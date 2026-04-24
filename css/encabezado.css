@@ -1,0 +1,67 @@
+.encabezado {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 15vh;
+}
+
+.imagen-encabezado {
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    width: 100%;
+    margin-left: 2%;
+}
+
+.iconos-encabezdo {
+    display: flex;
+    flex-direction: row;
+    justify-content: end;
+    align-items: center;
+    width: 100%;
+    margin-right: 2%;
+
+}
+
+
+.logo-principal {
+    width: 25%;
+
+}
+
+.icono {
+    width: 5%;
+    height: 5%;
+    margin: 2%;
+}
+
+.texto {
+    font-size: 1rem;
+}
+
+.pie {
+    height: 10vh;
+    text-align: center;
+    background-color: #006eba;
+    color: #ffffff;
+    padding: 1%;
+    margin-top: 2%;
+}
+
+.colr {
+    color: #006eba;
+}
+
+@media (max-width: 759px) {
+    .logo-principal {
+        width: 40%;
+
+    }
+
+    .icono {
+        width: 10%;
+        height: 10%;
+        margin: 2%;
+    }
+
+}

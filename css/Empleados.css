@@ -1,0 +1,55 @@
+.lista-empleados {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+
+}
+
+.borde {
+    border-color: rgba(105, 105, 105, 0.326);
+    border-radius: 10px;
+}
+
+.img-tamaño {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.aparecer {
+    display: none;
+}
+
+
+.scrol {
+    overflow-x: auto;
+    overflow-y: auto;
+    height: 70vh;
+}
+
+
+.img-tamaño img:hover {
+    transform: scale(0.9);
+    transition: all 0.5s ease-in-out;
+}
+
+@media (max-width: 759px) {
+    .desaparecer {
+        display: none;
+    }
+
+    .aparecer {
+        display: block;
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .scrol {
+        overflow-x: auto;
+        overflow-y: auto;
+        height: 50vh;
+    }
+
+}

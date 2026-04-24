@@ -1,0 +1,71 @@
+.mision-vision {
+    background-color: aliceblue;
+}
+
+.mision-vision p {
+    font-size: 1.5rem;
+    text-align: center;
+
+}
+
+.mision-vision h3 {
+    text-align: center;
+    margin-bottom: 2%;
+
+
+}
+
+.texto {
+    text-align: justify;
+    font-size: 1.2rem;
+}
+
+.mapa {
+    height: 100%;
+}
+
+.img-tamaño {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.img-tamaño img {
+    width: 100%;
+    clip-path: circle(50% at 50% 50%);
+}
+
+.img-tamaño img:hover {
+    transform: scale(0.9);
+    transition: all 0.5s ease-in-out;
+}
+
+.fuente {
+    font-family: 'Oswald', sans-serif;
+}
+
+@media (max-width: 992px) {
+    .img-tamaño img {
+        width: 50%;
+    }
+
+    .mapa {
+        height: 50vh;
+    }
+
+    .mision-vision {
+        margin-top: 1%;
+    }
+
+    .texto {
+        margin-bottom: 1%;
+        font-size: 1rem;
+    }
+
+    .texto h3,
+    h2 {
+        text-align: center;
+    }
+
+}
